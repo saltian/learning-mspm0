@@ -1,0 +1,21 @@
+# Rust
+target/
+**/*.elf
+**/*.bin
+**/*.hex
+
+# Cargo
+Cargo.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.o
+*.d

@@ -1,0 +1,8 @@
+[target.thumbv6m-none-eabi]
+runner = "echo"
+rustflags = [
+  "-C", "link-arg=-Tlink.x",
+]
+
+[alias]
+build-mcu = "build --target thumbv6m-none-eabi"
